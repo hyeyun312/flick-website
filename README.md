@@ -25,4 +25,4 @@ fonts/            Pretendard 웹폰트
 
 - 로컬에서 볼 때는 `index.html`을 바로 더블클릭하면 영상·폰트가 막힐 수 있어요. 폴더에서 `python3 -m http.server` 를 실행한 뒤 `http://localhost:8000` 으로 여세요.
 - 영문 장식 글꼴(Instrument Serif)만 Google Fonts에서 불러옵니다. 나머지는 모두 폴더 안에 들어 있습니다.
-- FLICK House 버튼은 `https://claude.ai/artifact/Nskni4rM7ozTxZ7zcmDSh5` 로 연결됩니다. 주소를 바꾸려면 `index.html`에서 이 주소를 찾아 바꾸면 됩니다.
+- FLICK House 버튼은 `https://hyeyun312.github.io/FLICK/` 로 연결됩니다. 주소를 바꾸려면 `index.html`에서 이 주소를 찾아 바꾸면 됩니다.
